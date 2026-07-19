@@ -1,0 +1,120 @@
+/* ============================================================================
+   Design Tokens — extracted from Figma "Frontend Test Figma"
+   ============================================================================ */
+
+:root {
+  /* ── Brand Colors ───────────────────────────────────────────────────────── */
+  --color-purple:          #4E2FD2;  /* core/wyze purple — Checkout CTA, plan badge */
+  --color-purple-hover:    #3D22B0;  /* Checkout hover state */
+  --color-purple-light:    #EDE7FB;  /* Purple tint for backgrounds */
+
+  /* ── Grays (Figma: Gray-C system) ───────────────────────────────────────── */
+  --color-obsidian:        #0B0D10;  /* Gray-C/Obsidian — primary text */
+  --color-gray-600:        #6F7882;  /* Gray-C/600 — secondary text, step labels */
+  --color-gray-400:        #9DA3AB;  /* Gray-C/400 — placeholder, disabled */
+  --color-gray-300:        #C4C9D0;  /* Gray-C/300 — borders, dividers */
+  --color-gray-200:        #E2E4E8;  /* Subtle borders */
+  --color-gray-100:        #F5F6F7;  /* Page background, card bg */
+  --color-white:           #FFFFFF;  /* Card surfaces, review panel */
+
+  /* ── Accent Colors ─────────────────────────────────────────────────────── */
+  --color-blue-border:     #1565C0;  /* Selected card border, Next button */
+  --color-blue-text:       #1565C0;  /* Learn More links, Next button text */
+  --color-blue-bg:         #E3F2FD;  /* Light blue background tint */
+
+  --color-green-badge:     #2E7D32;  /* "Save X%" badge background */
+  --color-green-badge-text:#FFFFFF;  /* Badge text */
+  --color-green-savings:   #1B5E20;  /* Savings callout text */
+  --color-green-savings-bg:#E8F5E9;  /* Savings callout background */
+  --color-green-shipping:  #2E7D32;  /* Shipping truck icon */
+  --color-green-free:      #2E7D32;  /* "FREE" text */
+
+  --color-red-strike:      #9E9E9E;  /* Struck-through compare prices */
+
+  /* ── Typography ─────────────────────────────────────────────────────────── */
+  --font-family:           'Inter', system-ui, -apple-system, sans-serif;
+
+  --fs-page-title:         24px;
+  --fw-page-title:         700;
+
+  --fs-step-label:         11px;
+  --fw-step-label:         600;
+  --ls-step-label:         1px;
+
+  --fs-step-title:         20px;
+  --fw-step-title:         700;
+
+  --fs-product-title:      14px;
+  --fw-product-title:      600;
+
+  --fs-product-desc:       12px;
+  --fw-product-desc:       400;
+
+  --fs-price:              14px;
+  --fw-price:              700;
+
+  --fs-compare-price:      12px;
+  --fw-compare-price:      400;
+
+  --fs-badge:              11px;
+  --fw-badge:              700;
+
+  --fs-review-title:       18px;
+  --fw-review-title:       700;
+
+  --fs-review-subtitle:    13px;
+  --fw-review-subtitle:    400;
+
+  --fs-review-item:        13px;
+  --fw-review-item:        500;
+
+  --fs-review-category:    11px;
+  --fw-review-category:    600;
+
+  --fs-total:              24px;
+  --fw-total:              700;
+
+  --fs-btn-cta:            16px;
+  --fw-btn-cta:            600;
+
+  --fs-selected-count:     14px;
+  --fw-selected-count:     500;
+
+  /* ── Spacing ────────────────────────────────────────────────────────────── */
+  --spacing-4:             4px;
+  --spacing-8:             8px;
+  --spacing-12:            12px;
+  --spacing-16:            16px;
+  --spacing-20:            20px;
+  --spacing-24:            24px;
+  --spacing-32:            32px;
+
+  --card-padding-x:        8px;      /* Figma: 8px left/right */
+  --card-padding-y:        16px;     /* Figma: 16px top/bottom */
+  --card-content-width:    344px;    /* Figma: 344×100 content area */
+
+  --section-gap:           13px;     /* Figma: gap between accordion sections */
+  --step-padding:          16px;
+
+  /* ── Layout ─────────────────────────────────────────────────────────────── */
+  --page-max-width:        1200px;
+  --builder-width:         768px;    /* Figma: Fixed 768px */
+  --review-width:          344px;    /* Figma: 344px */
+  --column-gap:            24px;
+
+  /* ── Radii ──────────────────────────────────────────────────────────────── */
+  --radius-card:           16px;
+  --radius-btn:            16px;
+  --radius-badge:          4px;
+  --radius-chip:           8px;
+  --radius-stepper:        8px;
+
+  /* ── Shadows ────────────────────────────────────────────────────────────── */
+  --shadow-card:           0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-review:         0 2px 8px rgba(0, 0, 0, 0.08);
+
+  /* ── Transitions ────────────────────────────────────────────────────────── */
+  --transition-fast:       150ms ease;
+  --transition-normal:     250ms ease;
+  --transition-slow:       400ms ease-in-out;
+}

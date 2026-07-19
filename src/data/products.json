@@ -1,0 +1,234 @@
+{
+  "steps": [
+    {
+      "id": 1,
+      "label": "STEP 1 OF 4",
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "nextLabel": "Next: Choose your plan"
+    },
+    {
+      "id": 2,
+      "label": "STEP 2 OF 4",
+      "title": "Choose your plan",
+      "icon": "shield",
+      "nextLabel": "Next: Choose your sensors"
+    },
+    {
+      "id": 3,
+      "label": "STEP 3 OF 4",
+      "title": "Choose your sensors",
+      "icon": "sensor",
+      "nextLabel": "Next: Add extra protection"
+    },
+    {
+      "id": 4,
+      "label": "STEP 4 OF 4",
+      "title": "Add extra protection",
+      "icon": "grid-dots"
+    }
+  ],
+  "products": [
+    {
+      "id": "cam-v4",
+      "stepId": 1,
+      "category": "cameras",
+      "name": "Wyze Cam v4",
+      "description": "The clevest Wyze Cam ever made.",
+      "learnMoreUrl": "#",
+      "badge": "Save 22%",
+      "image": "/src/assets/images/products/wyze-cam-v4-white.png",
+      "variants": [
+        {
+          "id": "white",
+          "color": "White",
+          "colorHex": "#FFFFFF",
+          "image": "/src/assets/images/products/wyze-cam-v4-white.png"
+        },
+        {
+          "id": "grey",
+          "color": "Grey",
+          "colorHex": "#9DA3AB",
+          "image": "/src/assets/images/products/wyze-cam-v4-gray.png"
+        },
+        {
+          "id": "black",
+          "color": "Black",
+          "colorHex": "#0B0D10",
+          "image": "/src/assets/images/products/wyze-cam-v4-black.png"
+        }
+      ],
+      "pricing": {
+        "active": 27.98,
+        "compare": 35.98
+      },
+      "preselected": {
+        "variantId": "white",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "cam-pan-v3",
+      "stepId": 1,
+      "category": "cameras",
+      "name": "Wyze Cam Pan v3",
+      "description": "Two directions, twice the protection.",
+      "learnMoreUrl": "#",
+      "badge": "Save 12%",
+      "image": "/src/assets/images/products/wyze-cam-pan-v3-white.png",
+      "variants": [
+        {
+          "id": "white",
+          "color": "White",
+          "colorHex": "#FFFFFF",
+          "image": "/src/assets/images/products/wyze-cam-pan-v3-white.png"
+        },
+        {
+          "id": "black",
+          "color": "Black",
+          "colorHex": "#0B0D10",
+          "image": "/src/assets/images/products/wyze-cam-pan-v3-black.png"
+        }
+      ],
+      "pricing": {
+        "active": 23.99,
+        "compare": 27.98
+      },
+      "preselected": {
+        "variantId": "white",
+        "quantity": 2
+      }
+    },
+    {
+      "id": "cam-floodlight-v2",
+      "stepId": 1,
+      "category": "cameras",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 180° wide-angle view for your garage.",
+      "learnMoreUrl": "#",
+      "badge": "Save 22%",
+      "image": "/src/assets/images/products/wyze-cam-floodlight-v2-white.png",
+      "variants": [
+        {
+          "id": "white",
+          "color": "White",
+          "colorHex": "#FFFFFF",
+          "image": "/src/assets/images/products/wyze-cam-floodlight-v2-white.png"
+        },
+        {
+          "id": "black",
+          "color": "Black",
+          "colorHex": "#0B0D10",
+          "image": "/src/assets/images/products/wyze-cam-floodlight-v2-black.png"
+        }
+      ],
+      "pricing": {
+        "active": 69.98,
+        "compare": 89.98
+      }
+    },
+    {
+      "id": "battery-cam-pro",
+      "stepId": 1,
+      "category": "cameras",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "learnMoreUrl": "#",
+      "image": "/src/assets/images/products/wyze-battery-cam-pro-white.png",
+      "variants": [
+        {
+          "id": "white",
+          "color": "White",
+          "colorHex": "#FFFFFF",
+          "image": "/src/assets/images/products/wyze-battery-cam-pro-white.png"
+        },
+        {
+          "id": "black",
+          "color": "Black",
+          "colorHex": "#0B0D10",
+          "image": "/src/assets/images/products/wyze-battery-cam-pro-black.png"
+        }
+      ],
+      "pricing": {
+        "active": 89.98,
+        "compare": 89.98
+      }
+    },
+    {
+      "id": "duo-cam-doorbell",
+      "stepId": 1,
+      "category": "cameras",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "See who's at the door and what they left behind.",
+      "learnMoreUrl": "#",
+      "image": "/src/assets/images/products/wyze-duo-cam-doorbell.png",
+      "pricing": {
+        "active": 59.99,
+        "compare": 59.99
+      }
+    },
+    {
+      "id": "cam-unlimited",
+      "stepId": 2,
+      "category": "plan",
+      "name": "Cam Unlimited",
+      "description": "Unlimited cloud storage for all your cameras.",
+      "image": "",
+      "pricing": {
+        "active": 9.99,
+        "compare": 12.99,
+        "isMonthly": true
+      },
+      "preselected": {
+        "quantity": 1
+      }
+    },
+    {
+      "id": "sense-motion-sensor",
+      "stepId": 3,
+      "category": "sensors",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Detect motion in any room.",
+      "image": "/src/assets/images/products/wyze-sense-motion-sensor.png",
+      "pricing": {
+        "active": 29.99,
+        "compare": 29.99
+      },
+      "preselected": {
+        "quantity": 2
+      }
+    },
+    {
+      "id": "sense-hub",
+      "stepId": 3,
+      "category": "sensors",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "The brain of your sensor network.",
+      "image": "/src/assets/images/products/wyze-sense-hub.png",
+      "pricing": {
+        "active": 0,
+        "compare": 29.92,
+        "isFree": true
+      },
+      "isRequired": true,
+      "preselected": {
+        "quantity": 1
+      }
+    },
+    {
+      "id": "microsd-card-256",
+      "stepId": 4,
+      "category": "accessories",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Local storage for continuous recording.",
+      "image": "/src/assets/images/products/wyze-microsd-card-256gb.png",
+      "pricing": {
+        "active": 20.98,
+        "compare": 20.98
+      },
+      "preselected": {
+        "quantity": 2
+      }
+    }
+  ]
+}
