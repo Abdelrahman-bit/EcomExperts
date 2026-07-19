@@ -1,0 +1,39 @@
+.appContainer {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: var(--spacing-32) var(--spacing-16);
+}
+
+.header {
+  margin-bottom: var(--spacing-32);
+}
+
+.header h1 {
+  font-size: var(--fs-page-title);
+  font-weight: var(--fw-page-title);
+  color: var(--color-obsidian);
+}
+
+.mainLayout {
+  display: flex;
+  gap: var(--column-gap);
+  flex-direction: column;
+}
+
+.builderColumn {
+  flex: 1;
+  max-width: var(--builder-width);
+}
+
+.reviewColumn {
+  width: 100%;
+  max-width: var(--review-width);
+}
+
+/* Tablet & Desktop Layout */
+@media (min-width: 1024px) {
+  .mainLayout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
