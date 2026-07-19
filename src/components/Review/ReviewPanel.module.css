@@ -1,0 +1,282 @@
+.panel {
+  background: #EFF4FE; /* Matches the main accordion card background */
+  border-radius: var(--radius-card);
+  padding: var(--spacing-24);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  margin-bottom: var(--spacing-20);
+}
+
+.title {
+  font-size: var(--fs-review-title);
+  font-weight: var(--fw-review-title);
+  color: var(--color-obsidian);
+  margin-bottom: var(--spacing-4);
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: var(--fs-review-subtitle);
+  font-weight: var(--fw-review-subtitle);
+  color: var(--color-gray-600);
+  line-height: 1.4;
+}
+
+/* ── Selected Items List ── */
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-20);
+  margin-bottom: var(--spacing-20);
+}
+
+.categorySection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.categoryHeader {
+  font-size: var(--fs-review-category);
+  font-weight: var(--fw-review-category);
+  text-transform: uppercase;
+  color: var(--color-gray-600);
+  letter-spacing: var(--ls-step-label);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  padding-bottom: var(--spacing-4);
+  margin: 0;
+}
+
+.categoryItems {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+
+.itemRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+}
+
+.thumbnailWrapper {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white);
+  border-radius: 6px;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.thumbnail {
+  max-width: 80%;
+  max-height: 80%;
+  object-fit: contain;
+}
+
+.itemInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.itemName {
+  font-size: var(--fs-review-item);
+  font-weight: var(--fw-review-item);
+  color: var(--color-obsidian);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.itemActions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+  flex-shrink: 0;
+}
+
+.priceWrapper :global(span) {
+  color: var(--color-purple) !important; /* All active prices in sidebar must be purple/blue */
+}
+
+/* ── Shipping Badge ── */
+.shippingBadge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-12) 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  margin-bottom: var(--spacing-20);
+}
+
+.shippingLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+}
+
+.iconBox {
+  width: 36px;
+  height: 36px;
+  background: var(--color-white);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.shippingIcon {
+  color: #10B981; /* green shipping truck outline */
+}
+
+.shippingText {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-obsidian);
+}
+
+.shippingRight {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.shippingCompare {
+  font-size: 12px;
+  text-decoration: line-through;
+  color: var(--color-gray-600);
+}
+
+.shippingActive {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-purple); /* FREE price also in purple/blue! */
+}
+
+/* ── Guarantee & Price Row ── */
+.guaranteePriceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-16);
+}
+
+.guaranteeBadgeBox {
+  flex-shrink: 0;
+}
+
+.guaranteeBadgeImg {
+  width: 64px;
+  height: auto;
+  display: block;
+}
+
+.pricingBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--spacing-8);
+}
+
+.financePill {
+  background: var(--color-purple);
+  color: var(--color-white);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.totalsStack {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.totalCompare {
+  font-size: var(--fs-compare-price);
+  color: var(--color-gray-600);
+  text-decoration: line-through;
+}
+
+.totalActive {
+  font-size: var(--fs-total);
+  font-weight: var(--fw-total);
+  color: var(--color-purple); /* Active total price in purple/blue! */
+}
+
+/* ── Centered Savings Banner ── */
+.savingsBanner {
+  color: #10B981; /* Simple green color */
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: var(--spacing-16);
+}
+
+/* ── Footer ── */
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+
+.checkoutBtn {
+  background: var(--color-purple);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-btn);
+  padding: var(--spacing-16);
+  font-size: var(--fs-btn-cta);
+  font-weight: var(--fw-btn-cta);
+  cursor: pointer;
+  width: 100%;
+  transition: opacity var(--transition-fast);
+}
+
+.checkoutBtn:hover {
+  opacity: 0.9;
+}
+
+.saveLaterBtn {
+  background: none;
+  border: none;
+  color: var(--color-gray-600);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: underline;
+  cursor: pointer;
+  align-self: center;
+  padding: var(--spacing-4) var(--spacing-8);
+}
+
+.saveLaterBtn:hover {
+  color: var(--color-obsidian);
+}
+
+/* ── Empty State ── */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--spacing-32) var(--spacing-16);
+  color: var(--color-gray-600);
+}
+
+.emptySubtext {
+  font-size: 12px;
+  margin-top: var(--spacing-8);
+  max-width: 220px;
+}

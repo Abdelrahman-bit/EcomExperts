@@ -1,0 +1,124 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-16);
+  padding: var(--spacing-16);
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-300);
+  border-radius: 12px;
+  transition: all var(--transition-fast);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  border-color: var(--color-gray-400);
+  box-shadow: var(--shadow-card);
+}
+
+.card.selected {
+  border-color: var(--color-blue-border);
+  border-width: 1.5px;
+  background-color: var(--color-white);
+}
+
+/* ── Badge (sits on top-left of the card/image) ── */
+.badgeWrapper {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+}
+
+/* ── Image Container (LEFT side) ── */
+.imageWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  margin-top: 8px; /* give some room for badge */
+}
+
+.productImage {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ── Content (RIGHT side) ── */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-obsidian);
+  line-height: 1.2;
+}
+
+.description {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--color-gray-600);
+  line-height: 1.4;
+  margin: 2px 0;
+}
+
+.learnMore {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-blue-text);
+  text-decoration: underline;
+  align-self: flex-start;
+  margin-bottom: 6px;
+}
+
+.learnMore:hover {
+  text-decoration: none;
+}
+
+/* ── Bottom Row ── */
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: var(--spacing-8);
+  border-top: 1px solid var(--color-gray-100);
+}
+
+.planButton {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-300);
+  border-radius: 8px;
+  color: var(--color-obsidian);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.planButton:hover {
+  background: var(--color-gray-100);
+}
+
+.planButton.selected {
+  background: var(--color-purple);
+  border-color: var(--color-purple);
+  color: var(--color-white);
+}
+
+.planButton.selected:hover {
+  opacity: 0.9;
+}
+

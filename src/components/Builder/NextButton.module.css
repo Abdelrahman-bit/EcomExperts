@@ -1,0 +1,29 @@
+.nextBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-8);
+  width: 100%;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-blue-text);
+  background: transparent;
+  border: 1.5px solid var(--color-blue-border);
+  border-radius: var(--radius-btn);
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.nextBtn:hover {
+  background: var(--color-blue-bg);
+}
+
+.nextBtn:active {
+  background: var(--color-blue-border);
+  color: var(--color-white);
+}
+
+.nextBtn svg {
+  flex-shrink: 0;
+}

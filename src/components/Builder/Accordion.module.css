@@ -1,0 +1,9 @@
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+}
+
+.nextWrapper {
+  margin-top: var(--spacing-16);
+}

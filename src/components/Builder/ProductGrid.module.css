@@ -1,0 +1,26 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-12);
+  width: 100%;
+}
+
+/* If the grid has an odd number of items, center the last item and keep it the same size */
+.grid > *:last-child:nth-child(odd) {
+  grid-column: 1 / span 2;
+  justify-self: center;
+  width: calc(50% - (var(--spacing-12) / 2));
+}
+
+/* Responsive: stack cards vertically on mobile screen sizes */
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .grid > *:last-child:nth-child(odd) {
+    grid-column: auto;
+    justify-self: stretch;
+    width: 100%;
+  }
+}

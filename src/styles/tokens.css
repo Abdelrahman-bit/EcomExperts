@@ -18,18 +18,18 @@
   --color-white:           #FFFFFF;  /* Card surfaces, review panel */
 
   /* ── Accent Colors ─────────────────────────────────────────────────────── */
-  --color-blue-border:     #1565C0;  /* Selected card border, Next button */
-  --color-blue-text:       #1565C0;  /* Learn More links, Next button text */
-  --color-blue-bg:         #E3F2FD;  /* Light blue background tint */
+  --color-blue-border:     #4E2FD2;  /* Selected card border, Next button (Figma purple) */
+  --color-blue-text:       #4E2FD2;  /* Learn More links, Next button text (Figma purple) */
+  --color-blue-bg:         #EFF4FE;  /* Light blue background tint for expanded steps */
 
-  --color-green-badge:     #2E7D32;  /* "Save X%" badge background */
+  --color-green-badge:     #4E2FD2;  /* "Save X%" badge is purple in the design */
   --color-green-badge-text:#FFFFFF;  /* Badge text */
   --color-green-savings:   #1B5E20;  /* Savings callout text */
   --color-green-savings-bg:#E8F5E9;  /* Savings callout background */
   --color-green-shipping:  #2E7D32;  /* Shipping truck icon */
   --color-green-free:      #2E7D32;  /* "FREE" text */
 
-  --color-red-strike:      #9E9E9E;  /* Struck-through compare prices */
+  --color-red-strike:      #D32F2F;  /* Struck-through compare prices (red in design) */
 
   /* ── Typography ─────────────────────────────────────────────────────────── */
   --font-family:           'Inter', system-ui, -apple-system, sans-serif;

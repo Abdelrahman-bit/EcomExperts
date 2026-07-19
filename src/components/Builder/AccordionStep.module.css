@@ -1,0 +1,96 @@
+.step {
+  background: transparent;
+  transition: all var(--transition-normal);
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-card);
+  margin-bottom: var(--spacing-8);
+}
+
+/* When expanded, it gets a distinct light blue card appearance */
+.step.expanded {
+  background-color: #EFF4FE;
+  border-color: #C5D9FC; /* light blue border */
+  padding: var(--spacing-16);
+  margin-bottom: var(--spacing-16);
+}
+
+/* ── Step Label ── */
+.stepLabel {
+  font-size: var(--fs-step-label);
+  font-weight: var(--fw-step-label);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-step-label);
+  color: var(--color-gray-600);
+  line-height: 1;
+}
+
+/* Collapsed step label has top divider line */
+.step:not(.expanded) .stepLabel {
+  border-top: 1px solid var(--color-gray-200);
+  padding-top: var(--spacing-16);
+}
+
+/* The first collapsed step doesn't need a top divider */
+.step:first-child:not(.expanded) .stepLabel {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* When expanded, the label doesn't need top border because it's inside the padded card */
+.step.expanded .stepLabel {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--spacing-8) 0 var(--spacing-12);
+  text-align: left;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+}
+
+.stepIcon {
+  color: var(--color-obsidian);
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: var(--fs-step-title);
+  font-weight: var(--fw-step-title);
+  color: var(--color-obsidian);
+  line-height: 1.2;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.selectedCount {
+  font-size: var(--fs-selected-count);
+  font-weight: var(--fw-selected-count);
+  color: var(--color-blue-text);
+  white-space: nowrap;
+}
+
+/* ── Body ── */
+.body {
+  transition: max-height var(--transition-slow);
+}
+
+.bodyInner {
+  padding: var(--spacing-12) 0 0;
+}

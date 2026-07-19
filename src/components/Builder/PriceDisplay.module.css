@@ -1,0 +1,25 @@
+.priceContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.comparePrice {
+  font-size: var(--fs-compare-price);
+  font-weight: var(--fw-compare-price);
+  color: var(--color-red-strike);
+  text-decoration: line-through;
+}
+
+.activePrice {
+  font-size: var(--fs-price);
+  font-weight: var(--fw-price);
+  color: var(--color-obsidian);
+}
+
+.freePrice {
+  color: var(--color-green-free);
+  font-weight: 700;
+}

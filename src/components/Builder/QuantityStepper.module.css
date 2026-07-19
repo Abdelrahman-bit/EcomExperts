@@ -1,0 +1,60 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-stepper);
+  overflow: hidden;
+  user-select: none;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: transparent;
+  color: var(--color-obsidian);
+  transition: background var(--transition-fast), color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.btn:hover:not(.disabled) {
+  background: var(--color-gray-100);
+}
+
+.btn:active:not(.disabled) {
+  background: var(--color-gray-200);
+}
+
+.btn.disabled {
+  color: var(--color-gray-300);
+  cursor: not-allowed;
+}
+
+.count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 32px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-obsidian);
+  border-left: 1px solid var(--color-gray-300);
+  border-right: 1px solid var(--color-gray-300);
+}
+
+/* ── Compact variant (for review panel) ── */
+.compact .btn {
+  width: 26px;
+  height: 26px;
+}
+
+.compact .count {
+  min-width: 22px;
+  height: 26px;
+  font-size: 12px;
+}
