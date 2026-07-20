@@ -1,32 +1,53 @@
-# React + TypeScript + Vite
+# Wyze Security System Bundle Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + TypeScript + Vite interactive web application for configuring a custom security system bundle.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Run Instructions
 
-## React Compiler
+Follow these instructions to install dependencies and run the project from a clean clone:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed (version 18+ is recommended).
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### 1. Install Dependencies
+Navigate to the project root directory and install npm packages:
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 2. Start Local Development Server
+Run the local dev server using Vite:
+```bash
+npm run dev
+```
+The application will launch and be accessible at `http://localhost:5173/` (or the first available port).
+
+### 3. Build for Production
+Generate the production-ready optimized assets under the `dist` directory:
+```bash
+npm run build
+```
+
+---
+
+## 🛠️ Architectural & Design Decisions
+
+### State Management & Performance Optimization
+- **Context Splitting**: Used a split React Context setup (`BundleStateContext` and `BundleDispatchContext`) to decouple state reading from dispatching actions. This prevents components that only dispatch actions (e.g., variant selectors, quantity selectors) from triggering unnecessary renders when the main bundle state updates.
+- **Local Persistence**: Integrated `localStorage` state persistence inside `BundleProvider` to auto-restore selection choices and current progress across page refreshes.
+
+### Widescreen Layout Support (Frame 1736)
+- **Fluid Layout transition**: Implemented a responsive media query breakpoint at `1736px` to change the two-column side-by-side layout (builder left, review right) into a stacked layout (builder top, review bottom).
+- **Horizontal Product Row**: Configured product card grids to arrange all cards in a horizontal line on widescreen viewports, adapting the cards from horizontal layouts to vertical columns with centered imagery.
+- **Split Summary Container**: Adjusted the review panel on widescreen viewports to distribute content into two columns:
+  - **Left Section**: Selection categories (cams, sensors, extras), items, and shipping badge.
+  - **Right Section**: 100% satisfaction badge with returns text, pricing block, savings message, and checkout button.
+
+---
+
+## ⚖️ Tradeoffs & Unfinished Items
+
+- **Breakpoint Testing**: The widescreen layout is configured at the target breakpoint of `1736px`. During development, it was temporarily set to `1400px` to test responsiveness inside smaller virtual browser viewports and verify correct grid-wrapping behavior.
+- **Card Heights**: On widescreen, cards use CSS flexbox column structures so that the pricing and button row always align at the bottom of the card, regardless of the differing product description lengths.

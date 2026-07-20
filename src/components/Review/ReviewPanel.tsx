@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import styles from './ReviewPanel.module.css';
 import { useBundleActions } from '../../hooks/useBundleActions';
 import { useProductsMap } from '../../hooks/useProductsMap';
-import { useReviewItems } from '../../hooks/useReviewItems';
+import { useReviewItems, type ReviewItem } from '../../hooks/useReviewItems';
 import { PriceDisplay } from '../Builder/PriceDisplay';
 import { QuantityStepper } from '../Builder/QuantityStepper';
 import { ShippingIcon, CamUnlimitedIcon } from '../Icons';
@@ -18,7 +18,7 @@ export const ReviewPanel: React.FC = () => {
     let activeTotal = 0;
     let compareTotal = 0;
 
-    Object.values(reviewData).forEach((list) => {
+    (Object.values(reviewData) as ReviewItem[][]).forEach((list) => {
       list.forEach(({ product, quantity }) => {
         // Free items are 0 active, but retain compare price
         const activeUnit = product.pricing.isFree ? 0 : product.pricing.active;
@@ -39,7 +39,7 @@ export const ReviewPanel: React.FC = () => {
   }, [reviewData]);
 
   const hasItems = useMemo(() => {
-    return Object.values(reviewData).some((list) => list.length > 0);
+    return (Object.values(reviewData) as ReviewItem[][]).some((list) => list.length > 0);
   }, [reviewData]);
 
   const handleCheckout = () => {
@@ -61,7 +61,7 @@ export const ReviewPanel: React.FC = () => {
 
             {/* Grouped Selected Items List */}
             <div className={styles.itemsList}>
-              {Object.entries(reviewData).map(([category, items]) => {
+              {(Object.entries(reviewData) as [string, ReviewItem[]][]).map(([category, items]) => {
                 if (items.length === 0) return null;
 
                 return (

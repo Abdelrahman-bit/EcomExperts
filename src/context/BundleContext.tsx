@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useReducer, useEffect, useMemo } from 'react';
-import type { BundleState, BundleAction, Product, ProductsData } from '../types';
+import type { BundleState, BundleAction, ProductsData } from '../types';
 import { makeSelectionKey } from '../utils/selectionHelpers';
 import productsData from '../data/products.json';
 
