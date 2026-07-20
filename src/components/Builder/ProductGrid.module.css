@@ -24,3 +24,17 @@
     width: 100%;
   }
 }
+
+/* Widescreen Layout: horizontal cards row */
+@media (min-width: 1736px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-16);
+  }
+
+  .grid > *:last-child:nth-child(odd) {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
+  }
+}

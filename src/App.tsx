@@ -7,10 +7,6 @@ function App() {
   return (
     <BundleProvider>
       <div className={styles.appContainer}>
-        <header className={styles.header}>
-          <h1>Let's get started!</h1>
-        </header>
-
         <main className={styles.mainLayout}>
           {/* Builder Column — the 4-step accordion */}
           <div className={styles.builderColumn}>

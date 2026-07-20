@@ -58,3 +58,29 @@
   height: 26px;
   font-size: 12px;
 }
+
+/* ── Mobile Touch Targets (WCAG compliance) ── */
+@media (max-width: 768px) {
+  .btn {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .count {
+    min-width: 36px;
+    height: 40px;
+    font-size: 14px;
+  }
+  
+  .compact .btn {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .compact .count {
+    min-width: 32px;
+    height: 36px;
+    font-size: 13px;
+  }
+}
+

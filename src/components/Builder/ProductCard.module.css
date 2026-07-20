@@ -13,8 +13,9 @@
 }
 
 .card:hover {
-  border-color: var(--color-gray-400);
-  box-shadow: var(--shadow-card);
+  border-color: var(--color-purple);
+  box-shadow: 0 4px 12px rgba(78, 47, 210, 0.08);
+  transform: translateY(-2px);
 }
 
 .card.selected {
@@ -22,6 +23,11 @@
   border-width: 1.5px;
   background-color: var(--color-white);
 }
+
+.card.selected:hover {
+  border-color: var(--color-purple-hover);
+}
+
 
 /* ── Badge (sits on top-left of the card/image) ── */
 .badgeWrapper {
@@ -120,5 +126,61 @@
 
 .planButton.selected:hover {
   opacity: 0.9;
+}
+
+/* Widescreen vertical card layout */
+@media (min-width: 1736px) {
+  .card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: var(--spacing-20) var(--spacing-16) var(--spacing-16);
+    height: 100%;
+  }
+
+  .imageWrapper {
+    width: 100%;
+    height: 130px;
+    margin: var(--spacing-8) 0 var(--spacing-16) 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+  }
+
+  .productImage {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: var(--spacing-8);
+  }
+
+  .title {
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .description {
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--color-gray-600);
+    margin: 0;
+  }
+
+  .learnMore {
+    font-size: 12px;
+    margin-bottom: var(--spacing-8);
+  }
+
+  .bottomRow {
+    margin-top: auto;
+    width: 100%;
+    padding-top: var(--spacing-12);
+  }
 }
 

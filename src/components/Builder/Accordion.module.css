@@ -7,3 +7,10 @@
 .nextWrapper {
   margin-top: var(--spacing-16);
 }
+
+@media (min-width: 1736px) {
+  .nextWrapper {
+    display: flex;
+    justify-content: center;
+  }
+}

@@ -162,12 +162,21 @@
   color: var(--color-purple); /* FREE price also in purple/blue! */
 }
 
-/* ── Guarantee & Price Row ── */
-.guaranteePriceRow {
+/* ── Summary Container & Guarantee ── */
+.summaryContainer {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-bottom: var(--spacing-16);
+}
+
+.guaranteeBlock {
+  display: flex;
+  align-items: center;
+}
+
+.guaranteeText {
+  display: none;
 }
 
 .guaranteeBadgeBox {
@@ -280,3 +289,81 @@
   margin-top: var(--spacing-8);
   max-width: 220px;
 }
+
+/* ── Widescreen Split Layout (>= 1736px) ── */
+.panelContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-20);
+}
+
+.leftColumn,
+.rightColumn {
+  width: 100%;
+}
+
+@media (min-width: 1736px) {
+  .panelContent {
+    flex-direction: row;
+    gap: 48px;
+    align-items: flex-start;
+  }
+
+  .leftColumn {
+    flex: 1.3;
+  }
+
+  .rightColumn {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-20);
+  }
+
+  .summaryContainer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--spacing-20);
+    margin-bottom: 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    padding-bottom: var(--spacing-20);
+  }
+
+  .guaranteeBlock {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-16);
+    text-align: left;
+  }
+
+  .guaranteeText {
+    display: block;
+  }
+
+  .guaranteeTitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-obsidian);
+    margin: 0 0 2px 0;
+  }
+
+  .guaranteeDesc {
+    font-size: 12px;
+    color: var(--color-gray-600);
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  .pricingBlock {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .savingsBanner {
+    text-align: center;
+    margin-bottom: 0;
+  }
+}
+
